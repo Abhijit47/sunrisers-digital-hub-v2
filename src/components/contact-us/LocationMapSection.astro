@@ -1,0 +1,57 @@
+---
+import {
+  IconArrowRightCircle,
+  IconLocation,
+  IconMapPin,
+} from '@tabler/icons-astro';
+import LocationMap from './location-map';
+---
+
+<!-- BEGIN: LocationMapSection -->
+<section
+  class='py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'
+  data-purpose='location-map-section'>
+  <div class='grid grid-cols-1 lg:grid-cols-12 gap-8 items-center'>
+    <!-- Left Description Column -->
+    <div class='lg:col-span-4'>
+      <div class='flex items-center gap-2 mb-2'>
+        <span class='w-5 h-0.75 bg-primary rounded-full'></span>
+        <span class='text-xs uppercase font-extrabold tracking-wider text-slate-500'>
+          OUR LOCATION
+        </span>
+      </div>
+      <h2 class='text-3xl font-extrabold text-[#0a1e3b] tracking-tight'>
+        Find Us Here
+      </h2>
+      <p class='text-sm text-slate-600 mt-2 mb-6 leading-relaxed'>
+        Visit our office or get in touch with us. We’d love to meet you!
+      </p>
+      <div class='flex items-start gap-3.5 mb-6'>
+        <div class='w-10 h-10 rounded-full bg-accent flex items-center justify-center shrink-0 mt-0.5'>
+          <IconMapPin class='size-5 text-primary' />
+        </div>
+        <div>
+          <p class='text-sm font-bold text-[#0a1e3b]'>123 Business Tower,</p>
+          <p class='text-sm font-medium text-slate-600'>
+            New Delhi – 110001, India
+          </p>
+        </div>
+      </div>
+      <a
+        class='inline-flex items-center gap-2 text-xs font-bold text-slate-800 bg-white border border-slate-300 hover:border-slate-400 px-5 py-2.5 rounded-full shadow-sm hover:shadow transition'
+        href='https://maps.google.com'
+        rel='noopener noreferrer'
+        target='_blank'>
+        <IconLocation class='size-5 text-muted-foreground' />
+        <i class='fa-solid fa-location-arrow text-brand-orange text-xs'></i>
+        <span>Get Directions</span>
+        <IconArrowRightCircle class='text-primary' />
+      </a>
+    </div>
+    <!-- Right Map Simulation -->
+    <div class='lg:col-span-8 w-full h-90 rounded-3xl overflow-hidden border border-slate-200/80 shadow-[0_4px_25px_rgba(0,0,0,0.03)]'>
+      <LocationMap client:visible />
+    </div>
+  </div>
+</section>
+<!-- END: LocationMapSection -->

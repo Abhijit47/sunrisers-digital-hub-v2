@@ -1,0 +1,92 @@
+---
+import {
+  IconHeadset,
+  IconHeartHandshake,
+  IconShieldCheck,
+} from '@tabler/icons-astro';
+---
+
+<!-- BEGIN: HeroSection -->
+<section
+  class='relative bg-[#0c182c] overflow-hidden'
+  data-purpose='hero-section'>
+  <!-- Background Graphic & Building Image -->
+  <div class='absolute inset-0 z-0'>
+    <img
+      alt='Sunrisers Digital Hub Office Building'
+      class='w-full h-full object-cover object-right opacity-35 lg:opacity-75'
+      src='https://lh3.googleusercontent.com/aida-public/AB6AXuD2a-Vm6ce-ry0i4YfBktqOVjwTLHOlNdYqXhRSoj5tkFGIDjB9R3jSRmItJn3Lw554-xrzXYgyrOhlUfI0gBmv6qaIPU9QtBf_YpUUCPYo6tLpTPV1gcVH-WUxeNOz8qgSuGIB1dAhNPF6cAOQ7IF97rX2fLkGwWJ9ew33t6YLI-NxTG5WqUlRd1CKlHGORQrauFJZeG1HpyYBB9Q0zEkyTLPOQxbVGBPPNS7KmerNwF4Uom4TGKQ-rw'
+    />
+    <div class='absolute inset-0 hero-gradient-overlay'></div>
+  </div>
+  <!-- Hero Main Content -->
+  <div class='relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28'>
+    <div class='max-w-2xl'>
+      <!-- Section Tag -->
+      <div class='flex items-center gap-2.5 mb-4'>
+        <span class='w-6 h-0.75 bg-primary rounded-full'></span>
+        <span class='text-xs uppercase font-extrabold tracking-widest text-slate-200'>
+          CONTACT US
+        </span>
+      </div>
+      <!-- Hero Headline -->
+      <h1 class='text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.15] mb-6'>
+        Let’s Grow Your <br />
+        <span class='text-transparent bg-clip-text bg-linear-to-r from-orange-400 via-amber-400 to-orange-500'>
+          Business Together
+        </span>
+      </h1>
+      <!-- Hero Subtitle -->
+      <p class='text-base sm:text-lg text-slate-300 font-normal leading-relaxed mb-10 max-w-xl'>
+        Have a question, need advice, or ready to start your digital growth
+        journey? Our team is here to help you!
+      </p>
+      <!-- 3 Feature Highlight Badges -->
+      <div class='grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2'>
+        <!-- Feature 1 -->
+        <div class='flex items-center gap-3'>
+          <div class='w-10 h-10 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 flex items-center justify-center shrink-0'>
+            <IconHeadset class='size-4 stroke-accent' />
+          </div>
+          <div>
+            <p class='text-xs font-bold text-white leading-tight'>
+              Quick Response
+            </p>
+            <p class='text-[11px] text-slate-400 leading-tight mt-0.5'>
+              Within 24 Hours
+            </p>
+          </div>
+        </div>
+        <!-- Feature 2 -->
+        <div class='flex items-center gap-3'>
+          <div class='w-10 h-10 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 flex items-center justify-center shrink-0'>
+            <IconHeartHandshake class='size-4 stroke-accent' />
+          </div>
+          <div>
+            <p class='text-xs font-bold text-white leading-tight'>
+              Expert Consultation
+            </p>
+            <p class='text-[11px] text-slate-400 leading-tight mt-0.5'>
+              Free of Cost
+            </p>
+          </div>
+        </div>
+        <!-- Feature 3 -->
+        <div class='flex items-center gap-3'>
+          <div class='w-10 h-10 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 flex items-center justify-center shrink-0'>
+            <IconShieldCheck class='size-4 stroke-accent' />
+          </div>
+          <div>
+            <p class='text-xs font-bold text-white leading-tight'>
+              Your Growth
+            </p>
+            <p class='text-[11px] text-slate-400 leading-tight mt-0.5'>
+              Our Priority
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- END: HeroSection -->

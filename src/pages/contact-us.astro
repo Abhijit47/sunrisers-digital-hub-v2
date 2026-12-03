@@ -1,16 +1,25 @@
 ---
 import Layout from '@/layouts/Layout.astro';
 import { createRoute } from 'astro-typesafe-routes/create-route';
+import FaqSection from '../components/contact-us/FAQSection.astro';
+import FormAndImmediateSupportSection from '../components/contact-us/FormAndImmediateSupportSection.astro';
+import HeroSection from '../components/contact-us/HeroSection.astro';
+import LocationMapSection from '../components/contact-us/LocationMapSection.astro';
+import QuickContactStrip from '../components/contact-us/QuickContactStrip.astro';
 
 export const Route = createRoute({
   routeId: '/contact-us',
 });
 
-const pathname = Astro.request.url.split('/')[3] || '/';
+// const pathname = Astro.request.url.split('/')[3] || '/';
 ---
 
 <Layout title='Contact Us'>
   <main>
-    <h1 class='text-2xl text-center font-bold mt-10'>{pathname} Route</h1>
+    <HeroSection />
+    <QuickContactStrip />
+    <FormAndImmediateSupportSection />
+    <LocationMapSection />
+    <FaqSection />
   </main>
 </Layout>

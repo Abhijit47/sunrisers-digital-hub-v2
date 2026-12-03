@@ -49,7 +49,7 @@ const footerLinks = {
     <!-- Top Grid of Footer Links -->
     <div class='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-14 border-b border-slate-800'>
       <!-- Brand Info -->
-      <div class='lg:col-span-4'>
+      <div class='lg:col-span-4 space-y-3'>
         <Link class='flex items-center gap-2 mb-4' to='/'>
           <Image
             src={Logo}
@@ -58,7 +58,7 @@ const footerLinks = {
             class={'w-auto h-12'}
           />
         </Link>
-        <p class='text-xs text-slate-400 mb-6 font-medium'>
+        <p class='text-sm text-muted mb-6 font-medium'>
           Strategy. Marketing. Automation. Growth.
         </p>
         <div class='flex items-center gap-3 text-slate-300'>
@@ -145,6 +145,22 @@ const footerLinks = {
               <path d='M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3' />
             </svg>
           </a>
+        </div>
+
+        <div>
+          <address class='text-sm'>
+            If you want to connect, please <br />
+            <a href='mailto:info@sunrisersdigitalhub.com' class='text-accent'>
+              info@sunrisersdigitalhub.com
+            </a>
+            .
+            <br />
+            Business hours:
+            <br />
+            Monday–Saturday
+            <br />
+            9:30 AM–6:30 PM
+          </address>
         </div>
       </div>
       <!-- Quick Links -->

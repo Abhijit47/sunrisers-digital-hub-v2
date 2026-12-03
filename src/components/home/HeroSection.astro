@@ -1,9 +1,11 @@
 ---
 import { cn } from '@/lib/utils';
+import Link from 'astro-typesafe-routes/link';
 import { Image } from 'astro:assets';
 import {
   ArrowRightIcon,
   BarChart2Icon,
+  BriefcaseBusinessIcon,
   ShieldCheckIcon,
   StarCheckIcon,
   Users2Icon,
@@ -35,28 +37,30 @@ import { buttonVariants } from '../ui/button';
       <!-- Eyebrow Category -->
       <div class='flex items-center gap-2 mb-4'>
         <span class='w-6 h-1 bg-primary rounded-full inline-block'></span>
-        <span class='text-xs uppercase tracking-widest font-extrabold text-muted-foreground'>
-          DIGITAL GROWTH PARTNER
+        <span class='text-xs uppercase tracking-widest font-extrabold text-muted'>
+          YOUR DIGITAL GROWTH PARTNER
         </span>
       </div>
       <!-- Big Bold Hero Headline -->
       <h1 class='text-4xl sm:text-5xl lg:text-[3.5rem] leading-[1.12] font-black text-background dark:text-foreground tracking-tight mb-5'>
-        Strategic Digital
+        Leading Digital Marketing
         <br />
-        Marketing to Grow
+        Agency in Bangalore for
         <br />
-        <span class='text-brand-orange'>Your Business</span>
+        <span class='text-primary'>Real Business Growth</span>
       </h1>
       <!-- Subheading Paragraph -->
-      <p class='text-base sm:text-lg text-muted-foreground font-normal leading-relaxed mb-8 max-w-xl'>
-        We help businesses generate qualified leads, increase conversions, and
-        build a strong digital presence with strategy, technology, and
-        performance marketing.
+      <p class='text-base text-muted font-normal leading-relaxed mb-8 max-w-xl'>
+        Sunrisers Digital Hub helps your business show up at the right moments,
+        communicate its value clearly and turn more of that attention into
+        enquiries and sales. We bring digital strategy, search engine
+        optimisation, paid advertising, social media, website development and AI
+        search visibility together in one focused growth plan.
       </p>
       <!-- CTA Buttons -->
       <div class='flex flex-wrap items-center gap-4 mb-14'>
-        <a
-          href='#consultation'
+        <Link
+          to='/contact-us'
           class={cn(
             buttonVariants({
               variant: 'default',
@@ -66,8 +70,8 @@ import { buttonVariants } from '../ui/button';
           )}>
           <span>Get a Free Consultation</span>
           <ArrowRightIcon className='w-3 h-3' />
-        </a>
-        <a
+        </Link>
+        <Link
           class={cn(
             buttonVariants({
               variant: 'secondary',
@@ -75,9 +79,10 @@ import { buttonVariants } from '../ui/button';
               class: 'rounded-full',
             }),
           )}
-          href='#work'>
-          <span>View Our Work</span>
-        </a>
+          to='/services'>
+          <span>Explore Our Services</span>
+          <BriefcaseBusinessIcon className='w-3 h-3' />
+        </Link>
       </div>
 
       <!-- Floating Metrics Badge Bar -->
@@ -95,7 +100,7 @@ import { buttonVariants } from '../ui/button';
                 useIndianSeparators={true}
               />
             </p>
-            <p class='text-[11px] text-muted-foreground font-medium whitespace-nowrap'>
+            <p class='text-[11px] text-muted font-medium whitespace-nowrap'>
               Projects Delivered
             </p>
           </div>
@@ -113,7 +118,7 @@ import { buttonVariants } from '../ui/button';
                 useIndianSeparators={true}
               />
             </p>
-            <p class='text-[11px] text-muted-foreground font-medium whitespace-nowrap'>
+            <p class='text-[11px] text-muted font-medium whitespace-nowrap'>
               Businesses Grown
             </p>
           </div>
@@ -131,7 +136,7 @@ import { buttonVariants } from '../ui/button';
                 useIndianSeparators={true}
               />
             </p>
-            <p class='text-[11px] text-muted-foreground font-medium whitespace-nowrap'>
+            <p class='text-[11px] text-muted font-medium whitespace-nowrap'>
               Years of Experience
             </p>
           </div>
@@ -150,7 +155,7 @@ import { buttonVariants } from '../ui/button';
                 decimalPlaces={1}
               />
             </p>
-            <p class='text-[11px] text-muted-foreground font-medium whitespace-nowrap'>
+            <p class='text-[11px] text-muted font-medium whitespace-nowrap'>
               Client Satisfaction
             </p>
           </div>

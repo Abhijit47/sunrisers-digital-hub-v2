@@ -10,13 +10,14 @@ import PreFooterBannerCTA from '@/components/home/PreFooterBannerCTA.astro';
 import WhyChooseUsSection from '@/components/home/WhyChooseUsSection.astro';
 import Layout from '@/layouts/Layout.astro';
 import { createRoute } from 'astro-typesafe-routes/create-route';
+import { wipeTransition } from '../lib/view-transitions';
 
 export const Route = createRoute({
   routeId: '/',
 });
 ---
 
-<Layout title='Home'>
+<Layout title='Home' transition:animate={wipeTransition}>
   <main>
     <HeroSection />
     <OurServicesSection />

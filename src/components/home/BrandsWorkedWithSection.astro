@@ -9,6 +9,7 @@ const response = await fetch('https://api.svgl.app', {
     'Content-Type': 'application/json',
     'Cache-Control': 'max-age=864000, stale-while-revalidate=864000',
   },
+  mode: 'cors',
   cache: 'force-cache',
 });
 const data = (await response.json()) as SVG[];
@@ -46,7 +47,7 @@ const logos = data
       </div>
       <!-- Corporate Partner Logos Row -->
       <Marquee duration={12} gap='3' class={'w-full'}>
-        {logos.map((logo) => (
+        {logos?.map((logo) => (
           <Image
             src={logo.route as string}
             alt={logo.id.toString()}

@@ -2,6 +2,7 @@
 import react from "@astrojs/react";
 import vercel from "@astrojs/vercel";
 import { cacheVercel } from "@astrojs/vercel/cache";
+import toolbarRoutes from "@shiftescape/astro-toolbar-routes";
 import tailwindcss from "@tailwindcss/vite";
 import astroTypesafeRoutes from "astro-typesafe-routes";
 import { defineConfig, envField } from "astro/config";
@@ -44,5 +45,6 @@ export default defineConfig({
     }),
     moonarc(),
     astroTypesafeRoutes(),
+    toolbarRoutes({ showInternalRoutes: false }),
   ],
 });

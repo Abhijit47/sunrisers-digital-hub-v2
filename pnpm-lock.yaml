@@ -29,6 +29,9 @@ importers:
       '@shadcn/react':
         specifier: ^0.3.1
         version: 0.3.1(@types/react@19.3.0)(react@19.3.1)
+      '@tabler/icons-astro':
+        specifier: ^3.55.0
+        version: 3.55.0(astro@7.4.12(@types/node@26.6.11)(@vercel/functions@3.11.3)(jiti@2.7.0)(yaml@2.9.1))
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
@@ -123,6 +126,9 @@ importers:
       '@astrojs/check':
         specifier: ^0.9.12
         version: 0.9.12(prettier-plugin-astro@1.1.2(prettier@3.10.1))(prettier@3.10.1)(typescript@6.0.3)
+      '@shiftescape/astro-toolbar-routes':
+        specifier: ^0.1.2
+        version: 0.1.2(astro@7.4.12(@types/node@26.6.11)(@vercel/functions@3.11.3)(jiti@2.7.0)(yaml@2.9.1))
       '@types/node':
         specifier: ^26.6.11
         version: 26.6.11
@@ -1910,6 +1916,12 @@ packages:
     resolution: {integrity: sha512-wMvZ3DGdnhCwtpeFbwKybSGfCcP52bZX77jMKgZvupmirgyA5KRLlkeQXkI2RGHIaD8TX2iWe2wcIEjjqzg2FQ==}
     engines: {node: '>=20.18.1'}
 
+  '@shiftescape/astro-toolbar-routes@0.1.2':
+    resolution: {integrity: sha512-r3kXGWODSlf3HTW0QOC45hVnPfB60VSUWLoQzDyLQDP68HReA8xVZPqgaGyMOrdRELz8W0rF6QwzQziEY6PaXw==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      astro: ^4.0.0 || ^5.0.0 || ^6.0.0
+
   '@shikijs/core@4.6.0':
     resolution: {integrity: sha512-bfd4OKgvoyXYiYmMRuleA656P4V7M/Du9lcTl38Ngm6KszMj7bq4J1IGZwSYR4c95Tv5UQALtYNWUwaI9UT3xw==}
     engines: {node: '>=20'}
@@ -1950,6 +1962,14 @@ packages:
 
   '@standard-schema/utils@0.3.0':
     resolution: {integrity: sha512-e7Mew686owMaPJVNNLs55PUvgz371nKgwsc4vxE49zsODpJEnxgxRo2y/OKrqueavXgZNMDVj3DdHFlaSAeU8g==}
+
+  '@tabler/icons-astro@3.55.0':
+    resolution: {integrity: sha512-XNNK1BpC8hmb5fK05Bdc1cF5VQD3PhyY4U2omqBPJ7tGHZg6vCkGgMFqESpi7y8wgAciLEqhtoM87EchVlX+Vw==}
+    peerDependencies:
+      astro: '>=4.0.0'
+
+  '@tabler/icons@3.55.0':
+    resolution: {integrity: sha512-ngGMQcduaI9os/6YY7tcWaJamGBNSwZXdpPtfuqw+zV42//tb1JFMZNqJoFeXnLQU9EwHqX9UfR9vxUodNKZkg==}
 
   '@tailwindcss/node@4.3.5':
     resolution: {integrity: sha512-yT53FzV4ke0cr/BguDxhWMpm5MJu1O2muzk+tKw6lKHjODAsYArBbWwFbJiaksfzFv1tpkO9QHGzmfs1hJT66g==}
@@ -6054,6 +6074,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@shiftescape/astro-toolbar-routes@0.1.2(astro@7.4.12(@types/node@26.6.11)(@vercel/functions@3.11.3)(jiti@2.7.0)(yaml@2.9.1))':
+    dependencies:
+      astro: 7.4.12(@types/node@26.6.11)(@vercel/functions@3.11.3)(jiti@2.7.0)(yaml@2.9.1)
+
   '@shikijs/core@4.6.0':
     dependencies:
       '@shikijs/primitive': 4.6.0
@@ -6099,6 +6123,13 @@ snapshots:
   '@standard-schema/spec@1.1.0': {}
 
   '@standard-schema/utils@0.3.0': {}
+
+  '@tabler/icons-astro@3.55.0(astro@7.4.12(@types/node@26.6.11)(@vercel/functions@3.11.3)(jiti@2.7.0)(yaml@2.9.1))':
+    dependencies:
+      '@tabler/icons': 3.55.0
+      astro: 7.4.12(@types/node@26.6.11)(@vercel/functions@3.11.3)(jiti@2.7.0)(yaml@2.9.1)
+
+  '@tabler/icons@3.55.0': {}
 
   '@tailwindcss/node@4.3.5':
     dependencies:

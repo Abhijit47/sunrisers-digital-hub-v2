@@ -62,7 +62,7 @@ export default function Faqs() {
   return (
     <section className={"pt-14 space-y-6"}>
       <h2 className="text-3xl text-center sm:text-4xl font-extrabold text-foreground tracking-tight">
-        Frequently Asked Questions
+        Frequently Asked <span className="text-primary">Questions</span>
       </h2>
       <Accordion
         type="single"

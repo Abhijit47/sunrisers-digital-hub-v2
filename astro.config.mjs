@@ -9,6 +9,7 @@ import moonarc from "moonarc";
 
 // https://astro.build/config
 export default defineConfig({
+  site: import.meta.env.SITE,
   adapter: vercel(),
   cache: {
     provider: cacheVercel(),

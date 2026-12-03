@@ -3,7 +3,9 @@ import type { SVG } from '@/types';
 import Marquee from '@moonarc/core/Marquee';
 import { Image } from 'astro:assets';
 
-const response = await fetch('https://api.svgl.app', {
+const url = new URL('/brand-logos.json', import.meta.env.SITE);
+
+const response = await fetch(url, {
   method: 'GET',
   headers: {
     'Content-Type': 'application/json',
@@ -13,6 +15,7 @@ const response = await fetch('https://api.svgl.app', {
   cache: 'force-cache',
 });
 const data = (await response.json()) as SVG[];
+console.log('BrandsWorkedWithSection data', data.length);
 
 const logos = data
   .map((l) => {

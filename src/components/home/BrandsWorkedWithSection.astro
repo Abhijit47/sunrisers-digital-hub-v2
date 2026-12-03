@@ -1,23 +1,26 @@
 ---
+import { GET } from '@/pages/brand-logos.json.ts';
 import type { SVG } from '@/types';
 import Marquee from '@moonarc/core/Marquee';
 import { Image } from 'astro:assets';
+// import { PUBLIC_BASE_URL } from 'astro:env/client';
 
-const url = new URL('/brand-logos.json', import.meta.env.SITE);
+let res = await GET();
+const data2 = (await res.json()) as SVG[];
 
-const response = await fetch(url, {
-  method: 'GET',
-  headers: {
-    'Content-Type': 'application/json',
-    'Cache-Control': 'max-age=864000, stale-while-revalidate=864000',
-  },
-  mode: 'cors',
-  cache: 'force-cache',
-});
-const data = (await response.json()) as SVG[];
-console.log('BrandsWorkedWithSection data', data.length);
+// const url = `${PUBLIC_BASE_URL}/logos.json`;
+// const response = await fetch(url.toString(), {
+//   method: 'GET',
+//   headers: {
+//     'Content-Type': 'application/json',
+//     'Cache-Control': 'max-age=864000, stale-while-revalidate=864000',
+//   },
+//   mode: 'cors',
+//   cache: 'force-cache',
+// });
+// const data = (await response.json()) as SVG[];
 
-const logos = data
+const logos = data2
   .map((l) => {
     if (typeof l.route === 'string') {
       return l;

@@ -1,6 +1,8 @@
 ---
 import Link from 'astro-typesafe-routes/link';
+import { Image } from 'astro:assets';
 import { ArrowRightCircle, SunIcon } from 'lucide-react';
+import AboutHeroBG from '../../../public/about-hero.jpg';
 import { buttonVariants } from '../ui/button';
 ---
 
@@ -41,10 +43,16 @@ import { buttonVariants } from '../ui/button';
       <div class='relative w-full max-w-lg lg:max-w-none rounded-2xl overflow-hidden shadow-2xl border border-white/10 group'>
         <!-- Modern Glass Building Representation -->
         <div class='relative h-72 sm:h-96 w-full bg-slate-900 overflow-hidden'>
-          <img
+          <!-- <img
             alt='Sunrisers Digital Hub Corporate Headquarters'
             class='w-full h-full object-cover object-center opacity-85 group-hover:scale-105 transition-transform duration-700 ease-out'
             src='/about-hero.jpg'
+          /> -->
+          <Image
+            src={AboutHeroBG}
+            alt='Abstract representation of a modern glass office building with a subtle overlay of the Sunrisers Digital Hub logo'
+            class='w-full h-full object-cover object-center opacity-85 group-hover:scale-105 transition-transform duration-700 ease-out'
+            inferSize
           />
           <!-- Hub Signboard Overlay on building facade -->
           <div class='absolute top-1/3 right-8 bg-[#091b3b]/90 backdrop-blur-md px-5 py-3 rounded-lg border border-sky-400/30 shadow-xl flex items-center gap-3'>
